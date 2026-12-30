@@ -1206,7 +1206,7 @@ def scan_local(
 
 @app.command("scan-pr")
 def scan_pr(
-    ref: Annotated[str, typer.Argument(help="PR reference, e.g. 'sonofg0tham/ward#42'.")],
+    ref: Annotated[str, typer.Argument(help="PR reference, e.g. 'craigmccart/ward#42'.")],
     fmt: OutputFormat = "pretty",
     threshold: ThresholdOption = "low",
     fail_on: FailOnOption = "high",
@@ -1391,7 +1391,7 @@ def update_rules() -> None:
         "at a directory\nof .yaml/.yml rule files:\n"
         "  ward scan-local --rule-pack ./security/ward-rules\n\n"
         "Out-of-band community rule-pack distribution is not implemented yet - "
-        "track it at\n  https://github.com/sonofg0tham/ward/issues"
+        "track it at\n  https://github.com/craigmccart/ward/issues"
     )
 
 
